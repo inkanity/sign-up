@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI";
+  line-height: 1.2;
+  background-color: #F4F1EA;
+}
+
+/* Page */
+.page {
+  max-width: 620px;
+  margin: 20px auto;
+  padding: 40px;
+  background-color: #FFFDF9;
+  border-radius: 32px;
+}
+
+.page__title {
+  font-size: 40px;
+  margin-bottom: 16px;
+  color: #232323;
+}
+
+.page__text {
+  margin-bottom: 40px;
+  color: rgba(111, 106, 100, 0.92);
+}
+
+.page__form {
+  display: grid;
+  grid-template-areas: 
+  "firstname lastname"
+  "email email"
+  "password passwordagain"
+  "agree agree"
+  "button button";
+  grid-gap: 16px;
+}
+
+.page__form-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: none;
+}
+
+.firstname {
+  grid-area: firstname;
+}
+
+.lastname {
+  grid-area: lastname;
+}
+
+.email {
+  grid-area: email;
+}
+
+.password {
+  grid-area: password;
+}
+
+.passwordagain {
+  grid-area: passwordagain;
+}
+
+.agree {
+  grid-area: agree;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.page__form-label {
+  font-size: 12px;
+  color: #4A4641;
+}
+
+.page__form-input {
+  padding: 18px 16px;
+  background-color: #FAF8F4;
+  border: 1px solid #E7E1D8;
+  border-radius: 16px;
+}
+
+.page__form-input,
+.page__form-input::placeholder {
+  font-size: 16px;
+  line-height: inherit;
+  color: #232323;
+}
+
+.page__form-checkbox {
+  appearance: none;
+  display: none;
+}
+
+.page__form-custom-checkbox {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 1px solid #4A4641;
+  border-radius: 4px;
+}
+
+.page__form-custom-checkbox_checked {
+  background-color: #4A4641;
+}
+
+.label-checkbox {
+  font-size: 16px;
+}
+
+.page__form-button {
+  grid-area: button;
+  font-family: "Segoe UI";
+  font-weight: 700;
+  font-size: 16px;
+  line-height: inherit;
+  padding: 20px;
+  color: #FFF;
+  background-color: #232323;
+  border: none;
+  border-radius: 20px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <title>Форма</title>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div class="page">
+      <h1 class="page__title">Создайте профиль в Bloom</h1>
+      <p class="page__text">Сохраните любимые букеты, отслеживайте заказы и получайте персональные предложения.</p>
+      <form class="page__form" method="post">
+        <fieldset class="page__form-item firstname">
+          <legend hidden></legend>
+          <label class="page__form-label" for="firstname">Имя</label>
+          <input class="page__form-input" id="firstname" name="firstname" placeholder="Иван">
+        </fieldset>
+        <fieldset class="page__form-item lastname">
+          <legend hidden></legend>
+          <label class="page__form-label" for="lastname">Фамилия</label>
+          <input class="page__form-input" id="lastname" name="lastname" placeholder="Соколов">
+        </fieldset>
+        <fieldset class="page__form-item email">
+          <legend hidden></legend>
+          <label class="page__form-label" for="email">E-mail</label>
+          <input class="page__form-input" id="email" name="email" placeholder="ivan@example.com">
+        </fieldset>
+        <fieldset class="page__form-item password">
+          <legend hidden></legend>
+          <label class="page__form-label" for="password">Пароль</label>
+          <input class="page__form-input" id="password" name="password" placeholder="*******">
+        </fieldset>
+        <fieldset class="page__form-item passwordagain">
+          <legend hidden></legend>
+          <label class="page__form-label" for="passwordagain">Повторите пароль</label>
+          <input class="page__form-input" id="passwordagain" name="passwordagain" placeholder="*******">
+        </fieldset>
+        <fieldset class="page__form-item agree">
+          <legend hidden></legend>
+          <input class="page__form-checkbox" id="agree" name="agree" type="checkbox">
+          <span class="page__form-custom-checkbox"></span>
+          <label class="page__form-label label-checkbox" for="agree">Я принимаю условия использования сервиса и политику обработки персональных данных.</label>
+        </fieldset>
+        <button class="page__form-button" type="submit">Создать аккаунт</button>
+      </form>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
