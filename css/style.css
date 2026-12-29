@@ -127,3 +127,16 @@ body {
   border: none;
   border-radius: 20px;
 }
+
+@media (max-width: 540px) {
+  .page__form {
+    grid-template-areas: 
+    "firstname"
+    "lastname"
+    "email"
+    "password"
+    "passwordagain"
+    "agree"
+    "button";
+  }
+}
